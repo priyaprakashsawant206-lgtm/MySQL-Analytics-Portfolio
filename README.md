@@ -22,8 +22,6 @@ This repository contains my SQL practice and data analysis work using **MySQL**.
 SQL-Data-Analysis-Projects/
 │
 ├── practise.sql
-├── joins.sql
-├── practisecompanyset3.sql
 ├── practisequestions(1).sql
 └── practisequestions(2).sql
 ```
